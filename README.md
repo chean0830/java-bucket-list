@@ -1,18 +1,23 @@
-## Getting Started
+Java BucketList  
+콘솔 기반 BucketList 관리 프로젝트입니다.
 
-Welcome to the VS Code Java world. Here is a guideline to help you get started to write Java code in Visual Studio Code.
+주요 기능  
+버킷리스트 조회  
+버킷리스트 추가  
+버킷리스트 삭제  
+버킷리스트 완료 처리  
 
-## Folder Structure
+사용 기술  
+Java  
+ArrayList  
+MVC Pattern  
+Exception Handling  
+Scanner  
+OOP  
 
-The workspace contains two folders by default, where:
-
-- `src`: the folder to maintain sources
-- `lib`: the folder to maintain dependencies
-
-Meanwhile, the compiled output files will be generated in the `bin` folder by default.
-
-> If you want to customize the folder structure, open `.vscode/settings.json` and update the related settings there.
-
-## Dependency Management
-
-The `JAVA PROJECTS` view allows you to manage your dependencies. More details can be found [here](https://github.com/microsoft/vscode-java-dependency#manage-dependencies).
+프로젝트 구조  
+BucketList : 데이터 관리  
+View : 화면 출력  
+Controller : 로직 처리  
+CommandHandler : 명령어 처리  
+Main : 프로그램 시작점  
